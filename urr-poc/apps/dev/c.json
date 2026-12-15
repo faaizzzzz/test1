@@ -1,3 +1,8 @@
 {
-  "replicas": 1
+  "replicas" : 3,
+  "zeta" : "1",
+  "image" : {
+    "tag" : "a-1797329398"
+  },
+  "alpha" : "2"
 }
